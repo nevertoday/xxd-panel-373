@@ -1,0 +1,4 @@
+interface:
+  display_name: "XXD Panel 373"
+  short_description: "彩底反白剪影：把照片里的典型物件拆成无描边反白剪影，错位散落在整片饱和色场上"
+  default_prompt: "Use $xxd-panel-373 to turn my photo into Colour-Field White Silhouettes artwork."

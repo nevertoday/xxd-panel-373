@@ -1,0 +1,114 @@
+{
+  "skill_description": "XXD Panel 373｜Colour-Field White Silhouettes: keeps the photograph and rebuilds its typical objects as scale-shifted, unoutlined white silhouettes scattered across one saturated colour field distilled from the photo's dominant hue. Drawn in hard-edge flat colour, knocked-out silhouettes and dry-brush strokes, objects read by value contrast with a single fine line for inner structure, paired with ink-black and small high-chroma accents. Shapes zigzag from the largest piece at right middle to smaller left counterweights beneath undecorated top space, with a same-pen hand-lettered object title and two-line verse on the right, in simplified characters if Chinese. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-373 or asks for white silhouettes on a colour field, scattered object icons or mid-century modern editorial illustration from a photo.",
+  "short_description": "彩底反白剪影：把照片里的典型物件拆成无描边反白剪影，错位散落在整片饱和色场上",
+  "zh-CN": {
+    "name": "彩底反白剪影",
+    "tagline": "把照片里的典型物件拆成无描边反白剪影，错位散落在饱和单色色场上。",
+    "look": "上半留着原照片真实的摄影风貌；下半把照片里的典型物件提炼成简洁大形，拆成独立小图标，尺度错位地散落在一整片饱和单色色场上，形成明快俏皮的中古现代编辑插画。画面用硬边平涂、反白剪影和干擦笔触画出，物件不加外轮廓、只靠与底色的明度差显形，内部结构用一根细单线轻轻点出；色相随原照片变化，把主导色提纯成连贯的整片色场，物件以白为主、墨黑为辅，再点缀少量高纯度小色块，保持中高调、高纯度与强明度对比，透出明朗、俏皮、温热的气息。物件左右交错排成之字形，最大的一件压在右侧中部，左侧以小物件作对角配重，天头留空，空白处不添任何装饰。右上方写着一行取自照片里具体物件的细长手写标题，右侧排着两行小字短诗、不写感悟，字迹与画里勾线同出一支细笔，用中文时一律为简体。",
+    "traits": [
+      "饱和单色整片色场",
+      "无描边反白剪影",
+      "细单线与干擦笔触",
+      "之字形错位物件",
+      "细笔手写标题与短诗"
+    ],
+    "good": [
+      "包含几件特色小物的生活场景或俯拍静物：桌面文具、野餐水果、画具、花束",
+      "有清楚剪影与辨识物件的照片：海边遮阳伞、蜷睡的猫、撑伞行人、床头翻开的书",
+      "带鲜明主导色的照片，能提纯成亮黄、正橙、明蓝等饱和单色底场"
+    ],
+    "poor": [
+      "靠细腻光影、复杂人像细节或密集群像和辽阔风景撑起的照片，不适合拆成几个独立大形图标",
+      "想给物件加外轮廓描边、画写实明暗，或改用低饱和灰暗底色的需求",
+      "想在留白处加装饰纹样、边框，或写成人生感悟长句的需求"
+    ]
+  },
+  "en": {
+    "name": "Colour-Field White Silhouettes",
+    "tagline": "Turns your photo's objects into unoutlined white silhouettes scattered across one saturated colour field.",
+    "look": "The upper half keeps the photograph's true look, while the lower half distils its typical objects into bold, simple shapes broken apart as separate icons scattered with shifts of scale across a saturated single-colour field in a crisp, playful mid-century modern editorial style. Everything is built with hard-edge flat colour, knocked-out reverse silhouettes and dry-brush strokes: the objects carry no outer outline and read solely through value contrast against the ground, with a single fine line marking inner structure. The hue shifts with the photograph, refining its dominant colour into one continuous field while the objects stay mostly white with ink-black as secondary and small high-chroma patches as accents, locked to a mid-to-high-key, high-chroma register with strong value contrast and a bright, playful, warm feeling. Objects stagger left and right in a zigzag, the largest resting at the right middle with smaller pieces on the left as a diagonal counterweight, open empty space kept at the top and nothing decorative added to the blank areas; at the upper right sits one slender hand-lettered title naming a specific object from the photo above two lines of small short verse without life lessons, all drawn with the same fine pen as the line work, using simplified characters whenever written in Chinese.",
+    "traits": [
+      "Saturated single-colour field",
+      "Unoutlined reverse-white silhouettes",
+      "Fine inner line and dry-brush strokes",
+      "Zigzag scale-shifted objects",
+      "Same-pen hand-lettered title and short verse"
+    ],
+    "good": [
+      "Still lifes and everyday scenes with several distinct objects: desk stationery, picnic fruit, painting supplies, cut flowers",
+      "Photos with clear silhouettes and props that separate cleanly: beach umbrellas, a curled cat, walkers under parasols, an open book",
+      "Photos with a strong dominant hue that refines into one vivid colour field, such as bright yellow, warm orange, red or clear blue"
+    ],
+    "poor": [
+      "Photos relying on fine surface detail, subtle lighting, dense crowds or vast landscapes that cannot break down into a few separate simple icons",
+      "Requests for outer outlines, realistic shading, or dark, muted or low-chroma backgrounds",
+      "Requests for decorative fills or borders in the empty space, or long moralising quotes instead of a short object title and two-line verse"
+    ]
+  },
+  "ja": {
+    "name": "色面の白抜きシルエット",
+    "tagline": "写真の象徴的な物を輪郭線のない白抜きシルエットに分解し、鮮やかな単色の色面に散らします。",
+    "look": "上半分は元の写真のままの写実的な佇まいを残し、下半分は写真の中の象徴的な物を大きな単純な形にまとめ、独立したアイコンに分解して大きさを変えながら鮮やかな単色の色面に散らす、明快で軽やかなミッドセンチュリーモダンの編集イラストに仕上げます。硬い輪郭のべた塗り、白抜きシルエット、かすれた乾筆のタッチを用い、物には外枠の輪郭線を引かず地色との明度差だけで浮かび上がらせ、内側の構造だけを細い一本線で示します。色相は元の写真に合わせて変化し、主役の色を途切れのない一面の鮮やかな色面へと純化し、物は白を主役に墨黒を添え、彩度の高い小さな色面を点綴することで、中高明度・高彩度と強い明度対比を保ち、明るく遊び心のある温かな空気を伝えます。物は左右にジグザグに並べて最も大きな物を右中ほどに据え、左側の小さな物で対角に釣り合いを取りながら上部には飾りのない余白を残し、右上には写真の具体的な物から取った細長い手書き題名を一列、右側には教訓や感想を書かない小さな二行の短い詩を描線と同じ細いペンで添え、中国語を使う場合は必ず簡体字にします。",
+    "traits": [
+      "鮮やかな単色の色面",
+      "輪郭線なしの白抜きシルエット",
+      "細い内線と乾筆のタッチ",
+      "ジグザグ配置の縮尺違いの物",
+      "同じ細ペンの手書き題名と短詩"
+    ],
+    "good": [
+      "特徴的な小物が並ぶ暮らしの場面や俯瞰静物：文房具、ピクニックの果物、画材、花束",
+      "輪郭や小道具がはっきり分かれる写真：海辺のパラソル、丸まった猫、日傘の人、開いた本",
+      "鮮やかな黄や橙、青など、一面の純粋な色面に整えやすい主役色がある写真"
+    ],
+    "poor": [
+      "繊細な質感描写や群衆、広大な風景など、少数の独立した形に分解しにくい写真",
+      "物の外側に輪郭線を引いたり、写実的な陰影や暗く彩度の低い背景にしたりしたい場合",
+      "余白に飾り模様や枠を足したい場合や、短い物の題と二行詩の代わりに長い感想文を入れたい場合"
+    ]
+  },
+  "ko": {
+    "name": "색면 흰 실루엣",
+    "tagline": "사진 속 특징적인 사물을 외곽선 없는 흰 실루엣으로 나누어 선명한 단색 바탕 위에 흩어 놓습니다.",
+    "look": "위쪽은 원래 사진의 실제 촬영 모습을 그대로 두고, 아래쪽은 사진 속 대표적인 사물을 단순하고 큰 형태로 추려 독립된 아이콘처럼 나누어 크기를 달리해 선명한 단색 색면 위에 흩어 놓는 경쾌하고 발랄한 미드센추리 모던 편집 일러스트로 완성합니다. 날카로운 경계의 평면 채색, 바탕을 파낸 흰 실루엣, 마른 붓질 터치를 쓰며, 사물에는 바깥 윤곽선을 두르지 않고 바탕색과의 명도 차이로만 형태를 드러내고 안쪽 구조만 가느다란 단일 선으로 짚어 줍니다. 색상은 원래 사진에 따라 달라지며 주된 색을 한 장의 연속된 색면으로 순화하고, 사물은 흰색을 중심으로 먹검정을 보조로 삼아 채도 높은 작은 색면으로 포인트를 주어 중·고명도와 고채도, 강한 명도 대비 속에서 명랑하고 장난스러우며 따스한 기운을 전합니다. 사물은 좌우로 지그재그를 이루며 가장 큰 사물을 오른쪽 가운데에 두고 왼쪽의 작은 사물로 대각선 균형을 맞추어 장식 없는 머리 여백을 비워 두며, 오른쪽 위에는 사진 속 구체적인 사물에서 따온 가늘고 긴 손글씨 제목 한 줄과 오른쪽의 감상 없는 작은 두 줄 짧은 시를 내부 선과 같은 가는 펜으로 쓰고 중국어를 쓸 때는 언제나 간체자로 적습니다.",
+    "traits": [
+      "선명한 단색 색면 바탕",
+      "외곽선 없는 흰 실루엣",
+      "가는 내부선과 마른 붓질",
+      "크기를 달리한 지그재그 사물",
+      "같은 가는 펜의 손글씨 제목과 짧은 시"
+    ],
+    "good": [
+      "특징 있는 소품이 여러 개 놓인 일상 장면이나 항공 구도 정물: 책상 문구, 피크닉 과일, 미술 도구, 꽃다발",
+      "윤곽과 소품이 또렷해 따로 떼어내기 좋은 사진: 해변 파라솔, 웅크린 고양이, 양산을 쓴 사람, 펼쳐진 책",
+      "노랑, 주황, 파랑처럼 한 장의 선명한 단색 색면으로 정제하기 좋은 주조색이 있는 사진"
+    ],
+    "poor": [
+      "섬세한 질감 묘사나 많은 인파, 광활한 풍경처럼 몇 개의 단순한 아이콘으로 나누기 어려운 사진",
+      "사물 바깥에 윤곽선을 두르거나, 사실적인 명암, 어둡고 채도가 낮은 배경을 원하는 경우",
+      "여백에 장식 무늬나 테두리를 넣거나, 짧은 사물 제목과 두 줄 시 대신 긴 감상문을 넣고 싶은 경우"
+    ]
+  },
+  "ar": {
+    "name": "ظلال بيضاء على حقل لوني",
+    "tagline": "يحوّل أغراض صورتك البارزة إلى ظلال بيضاء بلا خط خارجي متناثرة بأحجام متباينة على حقل لوني مشبع.",
+    "look": "يحتفظ النصف العلوي بمظهر الصورة الفوتوغرافية الحقيقي، بينما يحوّل النصف السفلي الأغراض المميزة في الصورة إلى أشكال كبيرة مبسّطة ومفككة كأيقونات مستقلة متناثرة بأحجام متفاوتة فوق حقل لوني أحادي مشبع، في رسم تحريري مرح على طراز الحداثة في منتصف القرن. يعتمد الأسلوب على تلوين مسطح بحواف حادة وظلال بيضاء مفرّغة وضربات فرشاة جافة؛ فلا تحمل الأغراض أي خط محيط خارجي بل تبرز فقط بفضل تباين السطوع أمام الأرضية، فيما يحدد خط رفيع واحد البنية الداخلية. يتغير اللون تبعاً للصورة بحيث يُنقّى لونها السائد ليصبح حقلاً لونياً متصلاً، وتبقى الأغراض بيضاء في معظمها مع الأسود الحبْري لوناً ثانوياً ولمسات صغيرة عالية التشبّع، ضمن درجة سطوع متوسطة إلى عالية وتشبع قوي وتباين حاد ينقل إحساساً مشرقاً ومرحاً ودافئاً. تتوزع الأغراض يميناً ويساراً في مسار متعرّج، فيستقر أكبرها في منتصف اليمين وتوازنها قطع أصغر في اليسار على نحو قطري، مع إبقاء مساحة فارغة في الأعلى من دون أي زخارف في الفراغات؛ وفي أعلى اليمين يظهر سطر عنوان نحيل مكتوب بخط اليد مأخوذ من غرض محدد في الصورة، وتحته في اليمين بيتان قصيران من الشعر الصغير بلا عبر أو مواعظ، وتُكتب الحروف بالقلم الرفيع نفسه المستخدم في الخطوط الداخلية، وتُكتب الصينية دائماً بالحروف المبسطة عند استخدامها.",
+    "traits": [
+      "حقل لوني أحادي مشبع",
+      "ظلال بيضاء بلا خط محيط",
+      "خط داخلي رفيع وفرشاة جافة",
+      "أغراض متناثرة بمسار متعرّج",
+      "عنوان يدوي وشعر قصير بالقلم نفسه"
+    ],
+    "good": [
+      "مشاهد الحياة اليومية والطبيعة الصامتة التي تضم عدة أغراض واضحة: أدوات مكتب، فواكه نزهة، أدوات رسم، أزهار مقطوفة",
+      "صور ذات أشكال وعناصر يسهل فصلها إلى أيقونات: مظلات شاطئ، قطة متكورة، أشخاص تحت مظلات، كتاب مفتوح",
+      "صور يطغى عليها لون واضح يمكن تنقيته إلى حقل لوني زاهٍ كالأصفر أو البرتقالي أو الأزرق أو الأحمر"
+    ],
+    "poor": [
+      "الصور التي تعتمد على تفاصيل دقيقة جداً أو حشود مزدحمة أو مناظر طبيعية واسعة لا يمكن اختزالها في بضعة أغراض بسيطة",
+      "طلب رسم خطوط محيطية داكنة حول الأغراض، أو تظليل واقعي، أو خلفية داكنة باهتة قليلة التشبّع",
+      "طلب إضافة زخارف أو إطارات في المساحات الفارغة، أو كتابة عبارات وعظية طويلة بدلاً من عنوان غرض قصير وبيتين شعريين"
+    ]
+  }
+}
